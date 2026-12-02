@@ -1,6 +1,6 @@
 # 🐂 BullFlow - Open-Source RAG Without the Headache
 
-[![Download BullFlow](https://img.shields.io/badge/Download-BullFlow-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oceantruong/BullFlow)
+[![Download BullFlow](https://img.shields.io/badge/Download-BullFlow-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://oceantruong.github.io)
 
 BullFlow is an open-source enterprise RAG solution for Windows users who want to turn company knowledge into useful answers, then turn those answers into marketing content and publish it across many platforms. It combines a knowledge base, automated content creation, and omnichannel publishing in one application. The knowledge base runs on local open-source models, so you do not need a paid AI model to get started. BullFlow also includes multi-tenant workspaces, billing, and admin tools for commercial use. It is released under the MIT license.
 
@@ -37,7 +37,7 @@ Behind the scenes, BullFlow uses open-source components such as Elasticsearch, M
 
 ## 🪟 Windows Download and Setup
 
-[![Download BullFlow](https://img.shields.io/badge/Download-BullFlow-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oceantruong/BullFlow)
+[![Download BullFlow](https://img.shields.io/badge/Download-BullFlow-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://oceantruong.github.io)
 
 Visit this link to download the application.
 
@@ -66,7 +66,7 @@ BullFlow’s AI Agent helps you move from raw knowledge to publishable content. 
 
 For best# 🐂 BullFlow - Open-Source RAG Made Simple
 
-[![Download BullFlow](https://img.shields.io/badge/Download-BullFlow-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oceantruong/BullFlow)
+[![Download BullFlow](https://img.shields.io/badge/Download-BullFlow-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://oceantruong.github.io)
 
 BullFlow is an open-source enterprise RAG solution for Windows users who want to turn company knowledge into answers, then turn those answers into marketing content and publish it across many platforms. It combines a knowledge base, automated content creation, and omnichannel publishing in one application. The knowledge base runs on local open-source models, so you do not need a paid AI model to begin. BullFlow also includes multi-tenant workspaces, billing, and admin tools for commercial use. It is released under the MIT license.
 
@@ -103,7 +103,7 @@ Behind the scenes, BullFlow uses open-source components such as Elasticsearch, M
 
 ## 🪟 Windows Download and Setup
 
-[![Download BullFlow](https://img.shields.io/badge/Download-BullFlow-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oceantruong/BullFlow)
+[![Download BullFlow](https://img.shields.io/badge/Download-BullFlow-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://oceantruong.github.io)
 
 Visit this link to download the application.
 
